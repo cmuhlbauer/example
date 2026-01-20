@@ -1,0 +1,7 @@
+WildKingdom
+----------------
+-wolfCount:int (- means private)
+-rabbitCount:int
+-monthCoung:int
+----------------
++timePasses() (+ means public)
