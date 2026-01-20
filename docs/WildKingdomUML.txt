@@ -2,6 +2,6 @@ WildKingdom
 ----------------
 -wolfCount:int (- means private)
 -rabbitCount:int
--monthCoung:int f
+-monthCoung:int
 ----------------
 +timePasses() (+ means public)
